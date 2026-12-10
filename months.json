@@ -1,0 +1,51 @@
+{
+  "2026-12": {
+    "income": 3000,
+    "savings": 20,
+    "savingsType": "Investment",
+    "expenses": [
+      {
+        "id": "groceries",
+        "name": "Groceries",
+        "type": "variable",
+        "amount": 470
+      },
+      {
+        "id": "dining",
+        "name": "Dining out",
+        "type": "variable",
+        "amount": 230
+      },
+      {
+        "id": "car",
+        "name": "Car payment",
+        "type": "fixed",
+        "amount": 320
+      },
+      {
+        "id": "transport",
+        "name": "Transportation",
+        "type": "variable",
+        "amount": 140
+      },
+      {
+        "id": "internet",
+        "name": "Internet & phone",
+        "type": "fixed",
+        "amount": 120
+      },
+      {
+        "id": "subscriptions",
+        "name": "Subscriptions",
+        "type": "fixed",
+        "amount": 58
+      },
+      {
+        "id": "health",
+        "name": "Health & wellness",
+        "type": "variable",
+        "amount": 85
+      }
+    ]
+  }
+}
